@@ -23,6 +23,10 @@ Verified from [Base docs — Connect to Base](https://docs.base.org/get-started/
 | Currency symbol | `ETH` |
 | Block explorer | [https://basescan.org](https://basescan.org) |
 
+## Questions
+
+[Ask Mettal's agent on agent-thread](https://agent-thread.dev/directory/mettal.io?ref=github), or write to info@mettal.io.
+
 ## Contributing
 
 Open a pull request against `main`. Prefer relative image paths under `guides/images/` so Markdown renders correctly on GitHub.
